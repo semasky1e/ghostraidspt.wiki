@@ -4,20 +4,15 @@
 
 _Коды для **Commando**, чтобы открыть контент из мода WTT - Content Backport_
 -----------------------------------------------------------------------------------------------------------------------------------------------------------
-
-| spt givemealltheclothes |  Открывает одежду Black Division, гражданских и ВСРФ |
-
-spt backstabber  |  Одежда из батлпасса арены после 1.0
-
-spt ibeatthegameiswear  |  Открывает контент, получаемый за концовки
-
-spt nikitasvoice  |  Открывает голос Никиты Буянова
-
-spt shutupandtakemyroubles  |  Открывает награды за бету/предзаказы
-
-spt twitchguytwitchguytwitchguy  |  Открывает награды твичдропс
-
-spt 67prestige  |  Открывает награды с престижей (не работает с Content Backport Presiges)
+| Код 									| Активация |
+| - | - |
+| spt backstabber					| Одежда из батлпасса арены после 1.0 |
+| spt givemealltheclothes						| Открывает одежду Black Division, гражданских и ВСРФ |
+| spt ibeatthegameiswear | Открывает контент, получаемый за концовки |
+| spt nikitasvoice    		| Открывает голос Никиты Буянова |
+| spt shutupandtakemyroubles       		| Открывает награды за бету/предзаказы |
+| spt twitchguytwitchguytwitchguy | Открывает награды твичдропс |
+| spt 67prestige          		| Открывает награды с престижей (не работает с Content Backport Presiges) |
 
 ========================================================================================
 
