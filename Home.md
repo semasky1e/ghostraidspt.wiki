@@ -1,1 +1,1 @@
-Welcome to the ghostraidspt wiki!
+Мини-wiki по сборке.
