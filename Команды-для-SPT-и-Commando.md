@@ -13,6 +13,7 @@ _Коды для **Commando**, чтобы открыть контент из м�
 | spt shutupandtakemyroubles       		| Открывает награды за бету/предзаказы |
 | spt twitchguytwitchguytwitchguy | Открывает награды твичдропс |
 | spt 67prestige          		| Открывает награды с престижей (не работает с Content Backport Presiges) |
+| spt catbeach         		| Открывает кастомизацию с обновления "KordBreach" (новую внешность, голос, и жетоны) |
 
 ========================================================================================
 
@@ -65,6 +66,7 @@ _Коды для **Commando**, чтобы получить гифты разра
 | SPLASH                | 3 x RSP-30 reactive signal cartridge (Blue) |
 | NewYear2024           | MPS Auto Assault-12 Gen 1 12ga automatic shotgun TerraGroup Labs, 3 x AA-12 12ga 20-round drum magazine, 60 x 12/70 RIP, 2 x Bottle of Tarkovskaya vodka, 2 x Bottle of Dan Jackiel whiskey, MTEK FLUX Ballistic helmet (MultiCam Alpine), Spiritus Systems Bank Robber chest rig (MultiCam Alpine), LBT-1476A 3Day Pack (MultiCam Alpine) |
 | TOKTOK1M              | 1,000,000 Roubles, Labrys access keycard (Only works in v4.0.0 and above) |
-| CUPSERIES             | LBT-2670 Slim Field Med Pack (Black), M.U.L.E. stimulant injector, SJ1 TGLabs combat stimulant injector, Adrenaline injector, SJ9 TGLabs combat stimulant injector, Obdolbos 2 cocktail injector, 3 x Ibuprofen painkillers, AFAK tactical individual first aid kit, 3 x CALOK-B hemostatic applicator, Grizzly medical kit, Vaseline balm (Only works in v4.0.0 and above) |
+| CUPSERIES             | LBT-2670 Slim Field Med Pack (Black), M.U.L.E. stimulant injector, SJ1 TGLabs combat stimulant injector, Adrenaline injector, SJ9 TGLabs combat stimulant injector, Obdolbos 2 cocktail injector, 3 x Ibuprofen painkillers, AFAK tactical individual first aid kit, 3 x CALOK-B hemostatic applicator, Grizzly medical kit, Vaseline balm (С обновления 4.0) |
 | ARENABATTLE           | Geneburn concert advertisement, Chain with Prokill medallion, 5 x GP coin, Arena poster (Only works in v4.0.0 and above) |
-| ROADMAP               | DevTac Ronin Respirator, Ars Arma CPC MOD.1 plate carrier (A-TACS FG), Eberlestock F5 Switchblade backpack (Dry Earth), 240 x 5.56x45mm M995, 3 x AR-15 5.56x45 Magpul PMAG 30 GEN M3 W STANAG 30-round magazine (FDE), Lone Star TX-15 DML 5.56x45 carbine (Only works in v4.0.0 and above) |
+| ROADMAP               | DevTac Ronin Respirator, Ars Arma CPC MOD.1 plate carrier (A-TACS FG), Eberlestock F5 Switchblade backpack (Dry Earth), 240 x 5.56x45mm M995, 3 x AR-15 5.56x45 Magpul PMAG 30 GEN M3 W STANAG 30-round magazine (FDE), Lone Star TX-15 DML 5.56x45 carbine (С обновления 4.0) |
+| Discord               | Ящик "Discord", Повязка "Discord" (С обновления 4.1) |
